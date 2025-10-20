@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delizioso - Fine Dining Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="index.css">
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="index.js"></script>
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!-- Top Header -->
+    <div class="top-header bg-light border-bottom">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center py-2">
+                <div class="d-flex align-items-center gap-3">
+                    <i class="bi bi-telephone"></i>
+                    <span class="small">Call us: +1 (555) 123-4567</span>
+                </div>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-decoration-none text-dark small">About Us</a>
+                    <a href="#" class="text-decoration-none text-dark small">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header bg-white sticky-top shadow-sm">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="container-fluid px-0">
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <a class="navbar-brand fw-bold fs-3" href="#">DELIZIOSO</a>
+
+                    <div class="d-flex align-items-center gap-3 order-lg-3">
+                        <button class="btn btn-link text-dark p-0" type="button">
+                            <i class="bi bi-search fs-5"></i>
+                        </button>
+                        <button class="btn btn-link text-dark p-0 position-relative" type="button">
+                            <i class="bi bi-heart fs-5"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                        </button>
+                        <button class="btn btn-link text-dark p-0 position-relative" type="button">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+                        </button>
+                        <button class="btn btn-outline-dark btn-sm">LOGIN</button>
+                        <button class="btn btn-dark btn-sm">REGISTER</button>
+                    </div>
+
+                    <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle fw-semibold" href="#"
+                                    data-bs-toggle="dropdown">MENU</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">All Menu</a></li>
+                                    <li><a class="dropdown-item" href="#">Chef's Special</a></li>
+                                    <li><a class="dropdown-item" href="#">Seasonal Menu</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle fw-semibold" href="#"
+                                    data-bs-toggle="dropdown">APPETIZERS</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Salads</a></li>
+                                    <li><a class="dropdown-item" href="#">Soups</a></li>
+                                    <li><a class="dropdown-item" href="#">Small Plates</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle fw-semibold" href="#" data-bs-toggle="dropdown">MAIN
+                                    COURSE</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Steaks & Grills</a></li>
+                                    <li><a class="dropdown-item" href="#">Seafood</a></li>
+                                    <li><a class="dropdown-item" href="#">Pasta & Risotto</a></li>
+                                    <li><a class="dropdown-item" href="#">Vegetarian</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle fw-semibold" href="#"
+                                    data-bs-toggle="dropdown">DESSERTS</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Cakes</a></li>
+                                    <li><a class="dropdown-item" href="#">Ice Cream</a></li>
+                                    <li><a class="dropdown-item" href="#">Traditional</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle fw-semibold" href="#"
+                                    data-bs-toggle="dropdown">BEVERAGES</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Wine Selection</a></li>
+                                    <li><a class="dropdown-item" href="#">Cocktails</a></li>
+                                    <li><a class="dropdown-item" href="#">Non-Alcoholic</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- Swipper slide -->
+    <section>
+        <div class="swiper swiper1">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">Slide 1 Text</div>
+                <div class="swiper-slide">Slide 2 Text</div>
+                <div class="swiper-slide">Slide 3 Text</div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- Brand Logos Section -->
+    <section class="brands-section py-4 bg-light">
+        <div class="container">
+            <div class="row g-4 align-items-center justify-content-center text-center">
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold brand-logo">DELIZIOSO</h5>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold brand-logo">ITALIAN HOUSE</h5>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold brand-logo">FUSION KITCHEN</h5>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold brand-logo">BISTRO 365</h5>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold brand-logo">GOURMET</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Grid -->
+    <section class="categories-grid py-5">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="category-card position-relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=600&fit=crop"
+                            alt="Appetizers" class="w-100">
+                        <div class="category-overlay">
+                            <h3 class="text-white fw-bold">APPETIZERS</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="category-card position-relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&h=600&fit=crop"
+                            alt="Main Course" class="w-100">
+                        <div class="category-overlay">
+                            <h3 class="text-white fw-bold">MAIN COURSE</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="category-card position-relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&h=600&fit=crop"
+                            alt="Desserts" class="w-100">
+                        <div class="category-overlay">
+                            <h3 class="text-white fw-bold">DESSERTS</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-3 mt-1">
+                <div class="col-md-6">
+                    <div class="category-card position-relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=400&fit=crop"
+                            alt="Chef's Special" class="w-100">
+                        <div class="category-overlay">
+                            <h3 class="text-white fw-bold">CHEF'S SPECIAL</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="category-card position-relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&h=400&fit=crop"
+                            alt="Seasonal Menu" class="w-100">
+                        <div class="category-overlay">
+                            <h3 class="text-white fw-bold">SEASONAL MENU</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Today's Special -->
+    <section class="products-section py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">🍽 Today's Special Offers!</h2>
+                <a href="#" class="text-decoration-none text-dark fw-semibold">View All</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=400&fit=crop"
+                                alt="Caesar Salad" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$8.99</span>
+                                <span class="text-muted text-decoration-line-through small">$11.99</span>
+                            </div>
+                            <h6 class="mb-2">Classic Caesar Salad</h6>
+                            <div class="d-flex gap-1">
+                                <span class="color-dot bg-success"></span>
+                                <span class="color-dot bg-warning"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-30%</span>
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=400&fit=crop"
+                                alt="Gourmet Burger" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$12.49</span>
+                                <span class="text-muted text-decoration-line-through small">$17.99</span>
+                            </div>
+                            <h6 class="mb-2">Gourmet Beef Burger</h6>
+                            <div class="d-flex gap-1">
+                                <span class="color-dot bg-dark"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&h=400&fit=crop"
+                                alt="Pasta" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$14.39</span>
+                                <span class="text-muted text-decoration-line-through small">$17.99</span>
+                            </div>
+                            <h6 class="mb-2">Truffle Mushroom Pasta</h6>
+                            <div class="d-flex gap-1">
+                                <span class="color-dot bg-secondary"></span>
+                                <span class="color-dot bg-light border"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-35%</span>
+                            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=400&h=400&fit=crop"
+                                alt="Sushi" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$16.24</span>
+                                <span class="text-muted text-decoration-line-through small">$24.99</span>
+                            </div>
+                            <h6 class="mb-2">Premium Sushi Platter</h6>
+                            <div class="d-flex gap-1">
+                                <span class="color-dot bg-info"></span>
+                                <span class="color-dot bg-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="products-section py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">🔥 Customer Favorites — Best Selling!</h2>
+                <a href="#" class="text-decoration-none text-dark fw-semibold">View All</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-40%</span>
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&h=400&fit=crop"
+                                alt="Ribeye Steak" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$26.99</span>
+                                <span class="text-muted text-decoration-line-through small">$44.99</span>
+                            </div>
+                            <h6 class="mb-2">Prime Ribeye Steak</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
+                            <img src="https://images.unsplash.com/photo-1625944230945-1b7dd3b949ab?w=400&h=400&fit=crop"
+                                alt="Lobster" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$32.99</span>
+                                <span class="text-muted text-decoration-line-through small">$43.99</span>
+                            </div>
+                            <h6 class="mb-2">Grilled Lobster Tail</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-30%</span>
+                            <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=400&h=400&fit=crop"
+                                alt="Salmon" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$18.89</span>
+                                <span class="text-muted text-decoration-line-through small">$26.99</span>
+                            </div>
+                            <h6 class="mb-2">Pan-Seared Salmon</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
+                            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=400&fit=crop"
+                                alt="Risotto" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$15.19</span>
+                                <span class="text-muted text-decoration-line-through small">$18.99</span>
+                            </div>
+                            <h6 class="mb-2">Truffle Mushroom Risotto</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desserts Section -->
+    <section class="products-section py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">Sweet Endings. Pure Perfection.🍰</h2>
+                <a href="#" class="text-decoration-none text-dark fw-semibold">View All</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=400&fit=crop"
+                                alt="Tiramisu" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$6.74</span>
+                                <span class="text-muted text-decoration-line-through small">$8.99</span>
+                            </div>
+                            <h6 class="mb-2">Classic Tiramisu</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-30%</span>
+                            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400&h=400&fit=crop"
+                                alt="Cheesecake" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$5.59</span>
+                                <span class="text-muted text-decoration-line-through small">$7.99</span>
+                            </div>
+                            <h6 class="mb-2">NY Style Cheesecake</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-20%</span>
+                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&h=400&fit=crop"
+                                alt="Chocolate Cake" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$7.19</span>
+                                <span class="text-muted text-decoration-line-through small">$8.99</span>
+                            </div>
+                            <h6 class="mb-2">Molten Chocolate Cake</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-2">-25%</span>
+                            <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&h=400&fit=crop"
+                                alt="Gelato" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-danger fw-bold">$4.49</span>
+                                <span class="text-muted text-decoration-line-through small">$5.99</span>
+                            </div>
+                            <h6 class="mb-2">Artisan Gelato Selection</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beverages Section -->
+    <section class="products-section py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">Premium Beverages 🍷</h2>
+                <a href="#" class="text-decoration-none text-dark fw-semibold">View All</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&h=400&fit=crop"
+                                alt="Red Wine" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-dark fw-bold">$45.00</span>
+                            </div>
+                            <h6 class="mb-2">Premium Red Wine</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1560512823-829485b8bf24?w=400&h=400&fit=crop"
+                                alt="Cocktail" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-dark fw-bold">$12.00</span>
+                            </div>
+                            <h6 class="mb-2">Signature Cocktails</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=400&fit=crop"
+                                alt="Coffee" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-dark fw-bold">$4.50</span>
+                            </div>
+                            <h6 class="mb-2">Espresso & Coffee</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="product-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=400&fit=crop"
+                                alt="Fresh Juice" class="w-100 product-img">
+                        </div>
+                        <div class="p-3">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="text-dark fw-bold">$6.00</span>
+                            </div>
+                            <h6 class="mb-2">Fresh Squeezed Juice</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">DELIZIOSO APP</h5>
+                    <div class="qr-placeholder bg-light p-4 mb-3" style="width: 120px; height: 120px;">
+                        <div class="text-center small text-muted">QR Code</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">LOYALTY</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Membership & Benefits</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">FOLLOW US</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
+                                    class="bi bi-facebook me-2"></i>Facebook</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
+                                    class="bi bi-instagram me-2"></i>Instagram</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
+                                    class="bi bi-tiktok me-2"></i>TikTok</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
+                                    class="bi bi-youtube me-2"></i>Youtube</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">CUSTOMER SERVICES</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Reservation Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">FAQs & Guides</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Find a Location</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">CONTACT US</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>info@delizioso.com</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 765-4321</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">WE ACCEPT</h6>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <span class="badge bg-primary">VISA</span>
+                        <span class="badge bg-warning text-dark">MASTERCARD</span>
+                        <span class="badge bg-info">AMEX</span>
+                        <span class="badge bg-success">PAYPAL</span>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="text-center text-muted small">
+                <p class="mb-0">© 2025. Mao Tityamony ft Taing Bunthea.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Swipper -->
+    <script>
+        const swiper1 = new Swiper('.swiper1', {
+            loop: true,
+            autoplay: {
+                delay: 2800,
+                disableOnInteraction: false,
+            },
+
+
+        });
+    </script>
+    <!-- Swipper slide js -->
+    <script src="https://unpkg.com/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
