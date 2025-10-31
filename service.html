@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="./index.js">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<style>
+    /* Hero Section */
+    .hero-banner {
+        background: url('https://via.placeholder.com/1920x600/222222/ffffff?text=Food+Background') center/cover no-repeat;
+        padding: 100px 20px;
+        text-align: center;
+        color: white;
+        position: relative;
+    }
+
+    .hero-banner::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        z-index: 1;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+    }
+
+    .breadcrumb-custom {
+        background: transparent;
+        font-size: 0.9rem;
+        padding: 0;
+        margin-top: 15px;
+    }
+
+    .breadcrumb-custom .breadcrumb-item a {
+        color: #f5a623;
+        text-decoration: none;
+    }
+
+    .breadcrumb-custom .breadcrumb-item+.breadcrumb-item::before {
+        color: white;
+    }
+
+    .breadcrumb-custom .breadcrumb-item.active {
+        color: white;
+    }
+
+    /* Service Cards */
+    .service-card {
+        background: #fff;
+        border-radius: 12px;
+        padding: 30px 20px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .service-card:hover {
+        transform: translateY(-10px) scale(1.03);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    .service-icon {
+        font-size: 3rem;
+        color: #f5a623;
+        margin-bottom: 20px;
+        transition: transform 0.4s ease;
+    }
+
+    .service-card:hover .service-icon {
+        transform: scale(1.1) rotate(10deg);
+    }
+
+    .service-title {
+        font-weight: 700;
+        font-size: 1.3rem;
+        color: #222;
+        margin-bottom: 15px;
+    }
+
+    .service-desc {
+        font-size: 0.95rem;
+        color: #666;
+        line-height: 1.5;
+    }
+</style>
+
+<body>
+
+    <header class="main-header bg-white sticky-top shadow-sm">
+        <div class="container bg-white">
+            <nav class="navbar navbar-expand-lg navbar-primary">
+                <div class="container-fluid px-0">
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <a class="navbar-brand fw-bold fs-3" href="#">THEA SHOP</a>
+
+                    <div class="d-flex align-items-center gap-3 order-lg-3">
+                        <button class="btn btn-link text-dark p-0 nav-icon" type="button">
+                            <i class="bi bi-search fs-5"></i>
+                        </button>
+                        <button class="btn btn-link text-dark p-0 position-relative nav-icon" type="button">
+                            <i class="bi bi-heart fs-5"></i>
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                        </button>
+                        <!-- Cart Button -->
+                        <button id="cart-btn" class="btn btn-link text-dark p-0 position-relative nav-icon"
+                            type="button">
+                            <i class="bi bi-cart3 fs-5"></i>
+                        </button>
+
+
+
+                        <button class="btn btn-outline-dark btn-sm nav-btn"><a href="./login.html">LOGIN</a></button>
+                        <button class="btn btn-dark btn-sm nav-btn"><a href="./register.html">REGISTER</a></button>
+                    </div>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <div class="d-flex gap-3 ms-auto nav-menu">
+                            <a href="index.html" class="text-decoration-none text-dark small nav-link-item">Home</a>
+                            <a href="chef.html" class="text-decoration-none text-dark small nav-link-item">About
+                                chef</a>
+                            <a href="./contact.html"
+                                class="text-decoration-none text-dark small nav-link-item">Contact</a>
+                            <a href="./service.html"
+                                class="text-decoration-none text-dark small nav-link-item">Service</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1 class="display-4 fw-bold">Services</h1>
+            <nav aria-label="breadcrumb" class="breadcrumb-custom">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="#">HOME</a></li>
+                    <li class="breadcrumb-item"><a href="#">PAGES</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">SERVICE</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <div class="container py-5">
+        <div class="row g-4">
+            <!-- Service 1 -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="service-title">Master Chefs</h3>
+                    <p class="service-desc">
+                        Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="service-title">Quality Food</h3>
+                    <p class="service-desc">
+                        Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="service-title">Online Order</h3>
+                    <p class="service-desc">
+                        Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="service-title">24/7 Service</h3>
+                    <p class="service-desc">
+                        Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <footer class="bg-white border-top pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">DELIZIOSO APP</h5>
+                    <div class="qr-placeholder bg-light p-4 mb-3" style="width: 120px; height: 120px;">
+                        <div class="text-center small text-muted">QR Code</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">LOYALTY</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Membership &
+                                Benefits</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">FOLLOW US</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
+                                    class="bi bi-facebook me-2"></i>Facebook</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
+                                    class="bi bi-instagram me-2"></i>Instagram</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
+                                    class="bi bi-tiktok me-2"></i>TikTok</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none"><i
+                                    class="bi bi-youtube me-2"></i>Youtube</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">CUSTOMER SERVICES</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Reservation Policy</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">FAQs & Guides</a></li>
+                        <li class="mb-2"><a href="#" class="text-dark text-decoration-none">Find a Location</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">CONTACT US</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>info@delizioso.com</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 765-4321</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">WE ACCEPT</h6>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <span class="badge bg-primary">VISA</span>
+                        <span class="badge bg-warning text-dark">MASTERCARD</span>
+                        <span class="badge bg-info">AMEX</span>
+                        <span class="badge bg-success">PAYPAL</span>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="text-center text-muted small">
+                <p class="mb-0">© 2025. Mao Tityamony ft Taing Bunthea.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS + Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+        });
+    </script>
+    <script src="https://unpkg.com/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

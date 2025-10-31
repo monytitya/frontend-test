@@ -1,30 +1,31 @@
- document.querySelectorAll('.dish-card').forEach(card => {
-            card.addEventListener('click', function() {
-                
-                document.querySelectorAll('.dish-card').forEach(c => c.classList.remove('active'));
+//For login
+document.getElementById('loginForm').addEventListener('submit', function (event) {
+            event.preventDefault(); 
 
-                this.classList.add('active');
-            });
-        });
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value.trim();
 
-        document.querySelectorAll('.add-btn').forEach(btn => {
-            btn.addEventListener('click', function(e) {
-                e.stopPropagation();
-                this.style.transform = 'scale(0.9)';
-                setTimeout(() => {
-                    this.style.transform = '';
-                }, 200);
-            });
+        
+            if (email === "admin@example.com" && password === "123456") {
+                alert("Login successful!");
+                window.location.href = "./index.html";
+            } else {
+                alert("Invalid email or password!");
+            }
         });
 
 
-document.addEventListener("DOMContentLoaded", function () {
-  const currentPage = window.location.pathname.split("/").pop();
-  const links = document.querySelectorAll(".nav-link, .top-header a");
-
-  links.forEach(link => {
-    if (link.getAttribute("href") === currentPage) {
-      link.classList.add("active");
-    }
-  });
+const swiper = new Swiper('.swiper1', {
+  loop: true,
+  autoplay: {
+    delay: 4000,
+    disableOnInteraction: false,
+  },
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+  effect: 'fade',
+  speed: 800,
 });
+
